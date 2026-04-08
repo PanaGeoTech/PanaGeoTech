@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PanaGeoTech | Engineering Technology Solutions</title>
+    <style>
+        :root {
+            --accent-red: #d32f2f;
+            --bg-black: #000000;
+            --glass-gray: rgba(26, 26, 26, 0.9);
+            --text-main: #e0e0e0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-black);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section with Logo */
+        .hero {
+            height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: radial-gradient(circle at center, #1a0505 0%, var(--bg-black) 70%);
+        }
+
+        .hero-logo {
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 20px rgba(211, 47, 47, 0.4));
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+        }
+
+        .hero p {
+            color: var(--accent-red);
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-top: 10px;
+        }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 50px 10%;
+            margin-top: -80px;
+        }
+
+        .service-card {
+            background: var(--glass-gray);
+            padding: 40px;
+            border-top: 4px solid var(--accent-red);
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .service-card h2 {
+            color: white;
+            font-size: 1.6rem;
+            margin: 0;
+        }
+
+        .card-icon {
+            width: 45px;
+            height: auto;
+            opacity: 0.8;
+            filter: grayscale(1) brightness(1.5);
+        }
+
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-card li {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 1rem;
+            color: #bbb;
+        }
+
+        .service-card li::before {
+            content: '›';
+            position: absolute;
+            left: 0;
+            color: var(--accent-red);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero-logo { max-width: 200px; }
+            .content-grid { margin-top: 20px; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <!-- Ensure your logo file is named logo.png in the same directory -->
+        <img src="images/PGTXLogo.jpg" alt="PanaGeoTech Logo" class="hero-logo">
+        <h1>PanaGeoTech</h1>
+        <p>GETTING RESULTS IS THE BOTTOM LINE</p>
+    </section>
+
+    <section class="content-grid">
+        <!-- Realty Organization -->
+        <div class="service-card">
+            <div class="card-header">
+                <h2>Realty Organization</h2>
+            </div>
+            <ul>
+                <li>Portfolio & Property Management</li>
+                <li>Strategic Consulting & Finance</li>
+                <li>Real Estate Marketing & Leasing</li>
+                <li>Tech Solutions for Modern Realty</li>
+            </ul>
+        </div>
+
+        <!-- Engineering Tech -->
+        <div class="service-card">
+            <div class="card-header">
+                <h2>Engineering Technology</h2>
+                <!-- Small secondary logo for branding consistency
+                <img src="logo.png" alt="PGT" class="card-icon"> --> 
+            </div>
+            <ul>
+                <li>Open Source Solution Empowerment</li>
+                <li>Big Data Systems & Cloud Migration</li>
+                <li>Sports & Financial Market Analytics</li>
+                <li>Automated Integrated Publishing</li>
+            </ul>
+        </div>
+
+        <!-- IP & Content -->
+        <div class="service-card">
+            <div class="card-header">
+                <h2>IP & Digital Content</h2>
+            </div>
+            <ul>
+                <li>Technology Generated Digital Content</li>
+                <li>Content Rights Protection</li>
+                <li>Virtual Property Development</li>
+                <li>Technology Based Media Publishing</li>
+            </ul>
+        </div>
+
+                <!-- 4th Wall -->
+        <div class="service-card">
+            <div class="card-header">
+                <h2>4th Wall</h2>
+            </div>
+            <ul>
+                <li>MORE Content</li>
+                <li>COMING SOON</li>
+            </ul>
+        </div>
+
+    </section>
+
+</body>
+</html>
