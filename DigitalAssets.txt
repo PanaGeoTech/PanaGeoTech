@@ -34,4 +34,11 @@ Other Property:
 -------------------------
 Greepy Music Ltd.  - music and video distribution
    portfolio of digital artists and art 
+   See Characters.txt
+
+
+Other Properties:
+The PanaGeoTech (score) Projection engine
+the proprietary PanaGeoPi= constants
+and the proprietary PanaGeo - Margin adjustments
     
