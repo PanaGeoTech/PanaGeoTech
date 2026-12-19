@@ -54,3 +54,6 @@ Sole property of G.F. Panagiotatos and PanaGeoTech.
 * Grelmo
 * Ray Gunn
 * Tweet Tater man
+* the magical mango man :
+    * Max Mango 
+    * Mr Mango 
